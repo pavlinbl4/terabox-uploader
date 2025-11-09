@@ -1,0 +1,15 @@
+site: 'terabox'
+#
+#base_dir: ".."
+
+USER_: {
+  'ndus': '',
+  'appId': '250528',
+  'uploadId': '',
+  'jsToken': '',
+  'browserId': ''
+
+}
+
+
+
